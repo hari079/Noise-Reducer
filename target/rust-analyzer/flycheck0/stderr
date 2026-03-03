@@ -1,0 +1,706 @@
+   0.552743600s  INFO prepare_target{force=false package_id=DeepFilterDataLoader v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF-data) target="libdfdata"}: cargo::core::compiler::fingerprint: fingerprint error for DeepFilterDataLoader v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF-data)/Check { test: false }/TargetInner { ..: lib_target("libdfdata", ["cdylib"], "C:\\Users\\haris\\Projects\\NoiseReducerApp\\DeepFilterNet-main\\pyDF-data\\src\\lib.rs", Edition2021) }
+   0.552845400s  INFO prepare_target{force=false package_id=DeepFilterDataLoader v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF-data) target="libdfdata"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\DeepFilterDataLoader-4a279e97ec0f9870\lib-libdfdata`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.568343500s  INFO prepare_target{force=false package_id=deep_filter v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\libDF) target="df"}: cargo::core::compiler::fingerprint: fingerprint error for deep_filter v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\libDF)/Check { test: false }/TargetInner { ..: lib_target("df", ["cdylib", "rlib", "staticlib"], "C:\\Users\\haris\\Projects\\NoiseReducerApp\\DeepFilterNet-main\\libDF\\src\\lib.rs", Edition2021) }
+   0.568372100s  INFO prepare_target{force=false package_id=deep_filter v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\libDF) target="df"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\deep_filter-46d7f2df2e4757a3\lib-df`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: <unknown>
+  16: <unknown>
+  17: git_midx_writer_dump
+  18: git_filter_source_repo
+  19: git_midx_writer_dump
+  20: BaseThreadInitThunk
+  21: RtlUserThreadStart
+   0.574147600s  INFO prepare_target{force=false package_id=hdf5 v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="hdf5"}: cargo::core::compiler::fingerprint: fingerprint error for hdf5 v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("hdf5", ["lib"], "C:\\Users\\haris\\.cargo\\git\\checkouts\\hdf5-rust-376c7122a8b605c2\\26046fb\\hdf5\\src\\lib.rs", Edition2021) }
+   0.574177500s  INFO prepare_target{force=false package_id=hdf5 v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="hdf5"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\hdf5-d489514afe293300\lib-hdf5`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.575416900s  INFO prepare_target{force=false package_id=hdf5 v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for hdf5 v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4)/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\haris\\.cargo\\git\\checkouts\\hdf5-rust-376c7122a8b605c2\\26046fb\\hdf5\\build.rs", Edition2021) }
+   0.575439200s  INFO prepare_target{force=false package_id=hdf5 v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\hdf5-7aae9ce67672933f\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_path
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.576277200s  INFO prepare_target{force=false package_id=hdf5-sys v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for hdf5-sys v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4)/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\haris\\.cargo\\git\\checkouts\\hdf5-rust-376c7122a8b605c2\\26046fb\\hdf5-sys\\build.rs", Edition2021) }
+   0.576294800s  INFO prepare_target{force=false package_id=hdf5-sys v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\hdf5-sys-c7d693ae32d797aa\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_path
+  13: git_filter_source_path
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.589902800s  INFO prepare_target{force=false package_id=hdf5-sys v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="hdf5_sys"}: cargo::core::compiler::fingerprint: fingerprint error for hdf5-sys v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("hdf5_sys", ["lib"], "C:\\Users\\haris\\.cargo\\git\\checkouts\\hdf5-rust-376c7122a8b605c2\\26046fb\\hdf5-sys\\src\\lib.rs", Edition2021) }
+   0.589939200s  INFO prepare_target{force=false package_id=hdf5-sys v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="hdf5_sys"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\hdf5-sys-e2a0aa4977ebd6fd\lib-hdf5_sys`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.592100800s  INFO prepare_target{force=false package_id=hdf5-types v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="hdf5_types"}: cargo::core::compiler::fingerprint: fingerprint error for hdf5-types v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("hdf5_types", ["lib"], "C:\\Users\\haris\\.cargo\\git\\checkouts\\hdf5-rust-376c7122a8b605c2\\26046fb\\hdf5-types\\src\\lib.rs", Edition2021) }
+   0.592136100s  INFO prepare_target{force=false package_id=hdf5-types v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="hdf5_types"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\hdf5-types-f20b701e95e2a3d6\lib-hdf5_types`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.593549100s  INFO prepare_target{force=false package_id=hdf5-types v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for hdf5-types v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4)/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\haris\\.cargo\\git\\checkouts\\hdf5-rust-376c7122a8b605c2\\26046fb\\hdf5-types\\build.rs", Edition2021) }
+   0.593572500s  INFO prepare_target{force=false package_id=hdf5-types v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4) target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\hdf5-types-7764a9e591b8df76\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_path
+  13: git_filter_source_path
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.640056500s  INFO prepare_target{force=false package_id=numpy v0.20.0 target="numpy"}: cargo::core::compiler::fingerprint: fingerprint error for numpy v0.20.0/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("numpy", ["lib"], "C:\\Users\\haris\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\numpy-0.20.0\\src\\lib.rs", Edition2021) }
+   0.640092500s  INFO prepare_target{force=false package_id=numpy v0.20.0 target="numpy"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\numpy-a10e40482db88c7f\lib-numpy`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: <unknown>
+  16: <unknown>
+  17: git_midx_writer_dump
+  18: git_filter_source_repo
+  19: git_midx_writer_dump
+  20: BaseThreadInitThunk
+  21: RtlUserThreadStart
+   0.640835100s  INFO prepare_target{force=false package_id=pyo3 v0.20.3 target="pyo3"}: cargo::core::compiler::fingerprint: fingerprint error for pyo3 v0.20.3/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("pyo3", ["lib"], "C:\\Users\\haris\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\pyo3-0.20.3\\src\\lib.rs", Edition2021) }
+   0.640860700s  INFO prepare_target{force=false package_id=pyo3 v0.20.3 target="pyo3"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\pyo3-1079b395a976a7bd\lib-pyo3`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.645256700s  INFO prepare_target{force=false package_id=pyo3 v0.20.3 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for pyo3 v0.20.3/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\haris\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\pyo3-0.20.3\\build.rs", Edition2021) }
+   0.645291900s  INFO prepare_target{force=false package_id=pyo3 v0.20.3 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\pyo3-44bb0cc29f0652c0\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_path
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.649949700s  INFO prepare_target{force=false package_id=pyo3-ffi v0.20.3 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for pyo3-ffi v0.20.3/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\haris\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\pyo3-ffi-0.20.3\\build.rs", Edition2021) }
+   0.649983600s  INFO prepare_target{force=false package_id=pyo3-ffi v0.20.3 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\pyo3-ffi-abf9bc36cc1ae518\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_path
+  13: git_filter_source_path
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.650596700s  INFO prepare_target{force=false package_id=pyo3-ffi v0.20.3 target="pyo3_ffi"}: cargo::core::compiler::fingerprint: fingerprint error for pyo3-ffi v0.20.3/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("pyo3_ffi", ["lib"], "C:\\Users\\haris\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\pyo3-ffi-0.20.3\\src\\lib.rs", Edition2021) }
+   0.650621200s  INFO prepare_target{force=false package_id=pyo3-ffi v0.20.3 target="pyo3_ffi"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\pyo3-ffi-69f1ecf1b2953493\lib-pyo3_ffi`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.652430000s  INFO prepare_target{force=false package_id=DeepFilterDataLoader v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF-data) target="libdfdata"}: cargo::core::compiler::fingerprint: fingerprint error for DeepFilterDataLoader v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF-data)/Check { test: true }/TargetInner { ..: lib_target("libdfdata", ["cdylib"], "C:\\Users\\haris\\Projects\\NoiseReducerApp\\DeepFilterNet-main\\pyDF-data\\src\\lib.rs", Edition2021) }
+   0.652462600s  INFO prepare_target{force=false package_id=DeepFilterDataLoader v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF-data) target="libdfdata"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\DeepFilterDataLoader-c0a0875f4440ddab\test-lib-libdfdata`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.654340900s  INFO prepare_target{force=false package_id=DeepFilterLib v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF) target="libdf"}: cargo::core::compiler::fingerprint: fingerprint error for DeepFilterLib v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF)/Check { test: false }/TargetInner { ..: lib_target("libdf", ["cdylib"], "C:\\Users\\haris\\Projects\\NoiseReducerApp\\DeepFilterNet-main\\pyDF\\src\\lib.rs", Edition2021) }
+   0.654384400s  INFO prepare_target{force=false package_id=DeepFilterLib v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF) target="libdf"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\DeepFilterLib-c87355c7bbc22e1e\lib-libdf`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.656034600s  INFO prepare_target{force=false package_id=DeepFilterLib v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF) target="libdf"}: cargo::core::compiler::fingerprint: fingerprint error for DeepFilterLib v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF)/Check { test: true }/TargetInner { ..: lib_target("libdf", ["cdylib"], "C:\\Users\\haris\\Projects\\NoiseReducerApp\\DeepFilterNet-main\\pyDF\\src\\lib.rs", Edition2021) }
+   0.656071900s  INFO prepare_target{force=false package_id=DeepFilterLib v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\pyDF) target="libdf"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\DeepFilterLib-1461cea94c4939f5\test-lib-libdf`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.659608000s  INFO prepare_target{force=false package_id=deep-filter-ladspa v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\ladspa) target="deep_filter_ladspa"}: cargo::core::compiler::fingerprint: fingerprint error for deep-filter-ladspa v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\ladspa)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("deep_filter_ladspa", ["cdylib"], "C:\\Users\\haris\\Projects\\NoiseReducerApp\\DeepFilterNet-main\\ladspa\\src\\lib.rs", Edition2021) }
+   0.659651100s  INFO prepare_target{force=false package_id=deep-filter-ladspa v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\ladspa) target="deep_filter_ladspa"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\deep-filter-ladspa-60a9829d5e033669\lib-deep_filter_ladspa`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.662660800s  INFO prepare_target{force=false package_id=deep-filter-ladspa v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\ladspa) target="deep_filter_ladspa"}: cargo::core::compiler::fingerprint: fingerprint error for deep-filter-ladspa v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\ladspa)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("deep_filter_ladspa", ["cdylib"], "C:\\Users\\haris\\Projects\\NoiseReducerApp\\DeepFilterNet-main\\ladspa\\src\\lib.rs", Edition2021) }
+   0.662693600s  INFO prepare_target{force=false package_id=deep-filter-ladspa v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\ladspa) target="deep_filter_ladspa"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\deep-filter-ladspa-d0d022434e1b3302\test-lib-deep_filter_ladspa`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.672625300s  INFO prepare_target{force=false package_id=deep_filter v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\libDF) target="df"}: cargo::core::compiler::fingerprint: fingerprint error for deep_filter v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\libDF)/Check { test: true }/TargetInner { ..: lib_target("df", ["cdylib", "rlib", "staticlib"], "C:\\Users\\haris\\Projects\\NoiseReducerApp\\DeepFilterNet-main\\libDF\\src\\lib.rs", Edition2021) }
+   0.672671200s  INFO prepare_target{force=false package_id=deep_filter v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\libDF) target="df"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\deep_filter-c2a709a3874d7401\test-lib-df`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.686947800s  INFO prepare_target{force=false package_id=df-demo v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\demo) target="df-demo-c"}: cargo::core::compiler::fingerprint: fingerprint error for df-demo v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\demo)/Check { test: false }/TargetInner { name: "df-demo-c", doc: true, ..: with_path("C:\\Users\\haris\\Projects\\NoiseReducerApp\\DeepFilterNet-main\\demo\\src\\capture.rs", Edition2021) }
+   0.686988800s  INFO prepare_target{force=false package_id=df-demo v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\demo) target="df-demo-c"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\df-demo-e470b4802ee174f7\bin-df-demo-c`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.692208500s  INFO prepare_target{force=false package_id=df-demo v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\demo) target="df-demo-c"}: cargo::core::compiler::fingerprint: fingerprint error for df-demo v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\demo)/Check { test: true }/TargetInner { name: "df-demo-c", doc: true, ..: with_path("C:\\Users\\haris\\Projects\\NoiseReducerApp\\DeepFilterNet-main\\demo\\src\\capture.rs", Edition2021) }
+   0.692240700s  INFO prepare_target{force=false package_id=df-demo v0.5.7-pre (C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\demo) target="df-demo-c"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\.fingerprint\df-demo-68fa1a5d6a7813bc\test-bin-df-demo-c`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_path
+   6: git_filter_source_path
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   Compiling hdf5-sys v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4)
+   Compiling pyo3-ffi v0.20.3
+error: failed to run custom build command for `pyo3-ffi v0.20.3`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\build\pyo3-ffi-de80393a4fe5edc7\build-script-build` (exit code: 1)
+  --- stdout
+  cargo:rerun-if-env-changed=PYO3_CROSS
+  cargo:rerun-if-env-changed=PYO3_CROSS_LIB_DIR
+  cargo:rerun-if-env-changed=PYO3_CROSS_PYTHON_VERSION
+  cargo:rerun-if-env-changed=PYO3_CROSS_PYTHON_IMPLEMENTATION
+  cargo:rerun-if-env-changed=PYO3_PRINT_CONFIG
+  cargo:rerun-if-env-changed=PYO3_USE_ABI3_FORWARD_COMPATIBILITY
+
+  --- stderr
+  error: the configured Python interpreter version (3.13) is newer than PyO3's maximum supported version (3.12)
+  = help: please check if an updated version of PyO3 is available. Current version: 0.20.3
+  = help: set PYO3_USE_ABI3_FORWARD_COMPATIBILITY=1 to suppress this check and build anyway using the stable ABI
+warning: build failed, waiting for other jobs to finish...
+error: failed to run custom build command for `hdf5-sys v0.8.1 (https://github.com/aldanor/hdf5-rust.git?rev=26046fb#26046fb4)`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `C:\Users\haris\Projects\NoiseReducerApp\DeepFilterNet-main\target\debug\build\hdf5-sys-98b23062fbc9e93d\build-script-build` (exit code: 101)
+  --- stdout
+  Searching for installed HDF5 (any version)...
+  Found no HDF5 installations.
+  Attempting to find HDF5 via pkg-config...
+  cargo:rerun-if-env-changed=HDF5_NO_PKG_CONFIG
+  cargo:rerun-if-env-changed=PKG_CONFIG_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG
+  cargo:rerun-if-env-changed=PKG_CONFIG
+  cargo:rerun-if-env-changed=HDF5_STATIC
+  cargo:rerun-if-env-changed=HDF5_DYNAMIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_ALL_STATIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_ALL_DYNAMIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_SYSROOT_DIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR
+  cargo:rerun-if-env-changed=HDF5_STATIC
+  cargo:rerun-if-env-changed=HDF5_DYNAMIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_ALL_STATIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_ALL_DYNAMIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64-pc-windows-msvc
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64_pc_windows_msvc
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_SYSROOT_DIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR
+
+  --- stderr
+
+  thread 'main' panicked at C:\Users\haris\.cargo\git\checkouts\hdf5-rust-376c7122a8b605c2\26046fb\hdf5-sys\build.rs:595:13:
+  Unable to locate HDF5 root directory and/or headers.
+  stack backtrace:
+     0: std::panicking::begin_panic_handler
+               at /rustc/17067e9ac6d7ecb70e50f92c1944e545188d2359/library\std\src\panicking.rs:697
+     1: core::panicking::panic_fmt
+               at /rustc/17067e9ac6d7ecb70e50f92c1944e545188d2359/library\core\src\panicking.rs:75
+     2: build_script_build::windows::<impl serde::de::Deserialize for build_script_build::Version>::deserialize
+     3: build_script_build::Config::emit_cfg_flags::{{closure}}
+     4: core::ops::function::FnOnce::call_once
+  note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.

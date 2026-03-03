@@ -1,0 +1,148 @@
+import os
+import numpy as np
+import torch
+from scipy.io import wavfile
+import torchaudio
+from speechbrain.inference import SpectralMaskEnhancement
+
+class NoiseReducer:
+    def _init_(self):
+        self.model = None
+        self.device = "cuda" if torch.cuda.is_available() else "cpu"
+        self.initialize_model()
+        
+    def initialize_model(self):
+        """Initialize the SpeechBrain enhancement model"""
+        try:
+            print(f"Loading SpeechBrain enhancement model on {self.device}...")
+            # Using SpeechBrain's pretrained spectral mask enhancement model
+            self.model = SpectralMaskEnhancement.from_hparams(
+                source="speechbrain/mtl-mimic-voicebank",
+                savedir="pretrained_models/mtl-mimic-voicebank",
+                run_opts={"device": self.device}
+            )
+            print("SpeechBrain model loaded successfully")
+        except Exception as e:
+            print(f"Error loading SpeechBrain model: {e}")
+            print("Attempting to use alternative model...")
+            try:
+                # Fallback to another enhancement model
+                self.model = SpectralMaskEnhancement.from_hparams(
+                    source="speechbrain/metricgan-plus-voicebank",
+                    savedir="pretrained_models/metricgan-plus-voicebank",
+                    run_opts={"device": self.device}
+                )
+            except Exception as e2:
+                print(f"Error loading alternative model: {e2}")
+                self.model = None
+    
+    def process_audio(self, audio_file_path):
+        """
+        Process an audio file to reduce noise
+        
+        Args:
+            audio_file_path: Path to the audio file
+            
+        Returns:
+            Path to the processed audio file
+        """
+        if self.model is None:
+            raise ValueError("Noise reduction model is not initialized")
+            
+        # Load audio file
+        try:
+            # Use torchaudio which handles various audio formats
+            waveform, sample_rate = torchaudio.load(audio_file_path)
+            
+            # Convert to mono if stereo
+            if waveform.shape[0] > 1:
+                waveform = torch.mean(waveform, dim=0, keepdim=True)
+                
+            # Resample if needed (SpeechBrain model expects 16kHz)
+            if sample_rate != 16000:
+                resampler = torchaudio.transforms.Resample(
+                    orig_freq=sample_rate, new_freq=16000
+                )
+                waveform = resampler(waveform)
+                sample_rate = 16000
+                
+            # Process with SpeechBrain
+            with torch.no_grad():
+                enhanced_waveform = self.model.enhance_batch(waveform)
+            
+            # Create output file path
+            output_dir = os.path.dirname(audio_file_path)
+            output_file = os.path.join(output_dir, "enhanced_" + os.path.basename(audio_file_path))
+            
+            # Save enhanced audio
+            torchaudio.save(
+                output_file, 
+                enhanced_waveform, 
+                sample_rate, 
+                encoding="PCM_S", 
+                bits_per_sample=16
+            )
+            
+            return output_file
+            
+        except Exception as e:
+            print(f"Error processing audio: {e}")
+            # Return original file if processing fails
+            return audio_file_path
+    
+    def process_realtime_audio(self, audio_chunk, sample_rate=16000):
+        """
+        Process audio chunk for real-time applications
+        
+        Args:
+            audio_chunk: Numpy array of audio samples
+            sample_rate: Sample rate of the audio
+            
+        Returns:
+            Processed audio chunk as numpy array
+        """
+        if self.model is None:
+            return audio_chunk
+        
+        try:
+            # Convert numpy array to torch tensor
+            # Ensure shape is [channels, time]
+            if len(audio_chunk.shape) == 1:
+                waveform = torch.tensor(audio_chunk, dtype=torch.float32).unsqueeze(0)
+            else:
+                waveform = torch.tensor(audio_chunk, dtype=torch.float32)
+                
+            # Normalize if needed (expects values between -1 and 1)
+            if waveform.abs().max() > 1.0:
+                waveform = waveform / waveform.abs().max()
+                
+            # Resample if needed
+            if sample_rate != 16000:
+                resampler = torchaudio.transforms.Resample(
+                    orig_freq=sample_rate, new_freq=16000
+                )
+                waveform = resampler(waveform)
+                
+            # Process with SpeechBrain
+            with torch.no_grad():
+                enhanced_waveform = self.model.enhance_batch(waveform)
+                
+            # Convert back to numpy array
+            enhanced_audio_np = enhanced_waveform.squeeze(0).cpu().numpy()
+            
+            return enhanced_audio_np
+            
+        except Exception as e:
+            print(f"Error in real-time processing: {e}")
+            return audio_chunk
+            
+    def get_model_info(self):
+        """Return information about the loaded model"""
+        if self.model is None:
+            return {"status": "Not loaded", "type": "None"}
+        
+        return {
+            "status": "Loaded",
+            "type": "SpeechBrain Enhancement",
+            "device": self.device
+        }
